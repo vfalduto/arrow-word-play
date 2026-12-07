@@ -1,15 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- arrow-word · "Rayon" — the sun is the definition cell.
-       A gold clue cell followed by two empty letter cells, on sand,
-       above a lagoon. Drawn on the 32-unit grid (not a shrunk 1024
-       master): at 16 px every edge still lands on a whole pixel.
-       The 1024 app-icon master is scripts/macos/icon-master.svg. -->
-  <rect width="32" height="32" rx="7" fill="#f4e3ba"/>
-  <path d="M0 21h32v4a7 7 0 0 1-7 7H7a7 7 0 0 1-7-7Z" fill="#2b8ba3"/>
-  <rect y="21" width="32" height="1.5" fill="#8ec9d4"/>
-  <rect x="6" y="26" width="20" height="1.5" rx=".75" fill="#d79921"/>
-  <rect x="3" y="9" width="8" height="8" rx="2.5" fill="#d79921"/>
-  <circle cx="7" cy="13" r="2.4" fill="#fcd56b"/>
-  <rect x="12" y="9" width="8" height="8" rx="2.5" fill="#fffefb"/>
-  <rect x="21" y="9" width="8" height="8" rx="2.5" fill="#fffefb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+  <!-- grillons · favicon — icon R3 « deux tons » (round 3, 2026-12-07): the
+       clue case alone, centred, top zone amber and bottom zone ink, no
+       triangles. Source of truth: web/public/dev/logo.html §5 (`pixel16`);
+       decision: docs/design/identite-v3/icone.html.
+       Drawn on the pixel: case 14 x 14 with a 1 px margin, zones 6 px, jour
+       2 px (the logo's 1.5/16 jour would straddle two pixel rows and turn
+       grey), outer radius 2 px, radius at the jour 0.6 px.
+       No background: the case sits on the transparent tab (2026-12-07).
+       Light = palette papier, dark = palette encre (prefers-color-scheme).
+       Twin raster drawing: scripts/gen-favicons.py (`draw16`, papier only:
+       an .ico/.png cannot follow the colour scheme). The 100-unit app-icon
+       master is scripts/macos/icon-master.svg. -->
+  <style>
+    .a { fill: #d79921 } .c { fill: #1c2126 }
+    @media (prefers-color-scheme: dark) {
+      .a { fill: #e7a93a } .c { fill: #3f4954 }
+    }
+  </style>
+  <path class="a" d="M1,3 a2,2 0 0 1 2,-2 H13 a2,2 0 0 1 2,2 V6.4 a0.6,0.6 0 0 1 -0.6,0.6 H1.6 a0.6,0.6 0 0 1 -0.6,-0.6 Z"/>
+  <path class="c" d="M1,9.6 a0.6,0.6 0 0 1 0.6,-0.6 H14.4 a0.6,0.6 0 0 1 0.6,0.6 V13 a2,2 0 0 1 -2,2 H3 a2,2 0 0 1 -2,-2 Z"/>
 </svg>

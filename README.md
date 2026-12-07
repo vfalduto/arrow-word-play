@@ -8,7 +8,7 @@ Grilles de mots fléchés jouables dans le navigateur. Le site est statique : un
 
 ## Publier une grille
 
-1. Dans Arrowword, exporter le projet (`.arw`).
+1. Dans Grillons, exporter le projet (`.arw`).
 2. Déposer le fichier dans `grids/` sous un nom en minuscules, chiffres et tirets : `grids/ma-grille.arw`.
 3. Commiter, pousser. Le lien est `…/#/ma-grille`.
 
