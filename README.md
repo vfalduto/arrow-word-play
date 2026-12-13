@@ -16,4 +16,4 @@ La partie en cours (lettres, chrono, règles) est sauvegardée dans le navigateu
 
 ## Mettre à jour le player
 
-Depuis le repo `arrow-word` : `just publish-play <chemin de ce clone>`, puis commiter ici.
+Depuis Grillons : `just web-build`, puis copier `web/dist-play/index.html` et `web/dist-play/assets/` ici (en retirant les anciens fichiers de `assets/`), puis commiter.
