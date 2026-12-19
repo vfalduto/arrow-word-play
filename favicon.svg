@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
   <!-- grillons · favicon — icon R3 « deux tons » (round 3, 2026-12-07): the
        clue case alone, centred, top zone amber and bottom zone ink, no
-       triangles. Source of truth: web/public/dev/logo.html §5 (`pixel16`);
+       triangles. Source of truth: web/public/dev/logo.html d’arrow-word (c795127e) §5 (`pixel16`);
        decision: docs/design/identite-v3/icone.html.
        Drawn on the pixel: case 14 x 14 with a 1 px margin, zones 6 px, jour
        2 px (the logo's 1.5/16 jour would straddle two pixel rows and turn
